@@ -1,3 +1,17 @@
 # Write your MySQL query statement below
-select max(salary ) as SecondHighestSalary from Employee
-where salary < (select max(salary)from Employee);
+
+WITH TMP AS (
+    SELECT 
+        salary,
+        DENSE_RANK() OVER(
+            ORDER BY salary DESC
+        ) AS rn
+    FROM Employee
+)
+
+SELECT MAX(salary) AS SecondHighestSalary
+FROM TMP
+WHERE rn = 2;
+
+
+
