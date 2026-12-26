@@ -1,12 +1,12 @@
-class Solution:
-    def containsDuplicate(self, nums: list[int]) -> bool:
-        hashset= set()
-        for n in nums:
-            if n in hashset:
-                return True
-            hashset.add(n)
-        return False
-
-
-
-        
+class Solution(object):
+    def containsDuplicate(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: bool
+        """
+        hash_map ={}
+        for i in range(len(nums)):
+            if nums[i] >1 in hash_map:
+                return true 
+            else:
+                false
