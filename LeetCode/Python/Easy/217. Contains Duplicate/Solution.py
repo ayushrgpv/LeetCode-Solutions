@@ -10,4 +10,4 @@ class Solution(object):
         #         return True 
         #     hash_map[i] =1
         # return False
- return len(nums) != len(set(nums))
+        return len(nums) != len(set(nums))
