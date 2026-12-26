@@ -7,6 +7,6 @@ class Solution(object):
         hash_map ={}
         for i in range(len(nums)):
             if i >1 in hash_map:
-                return true 
+                return True 
             hash_map[i] =1
         return False
