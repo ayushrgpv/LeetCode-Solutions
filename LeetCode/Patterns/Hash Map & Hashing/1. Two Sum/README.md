@@ -9,7 +9,7 @@ Array, Hash Table
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 20.4 MB
+- **Memory:** 20.2 MB
 
 ---
 
