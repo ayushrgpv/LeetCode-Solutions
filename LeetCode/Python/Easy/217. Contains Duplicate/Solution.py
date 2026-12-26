@@ -8,4 +8,4 @@ class Solution(object):
         for i in range(len(nums)):
             if nums[i] >1 in hash_map:
                 return true 
-            return false
+            
