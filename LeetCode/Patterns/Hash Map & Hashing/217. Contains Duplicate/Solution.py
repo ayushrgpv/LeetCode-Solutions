@@ -9,4 +9,4 @@ class Solution(object):
             if nums[i] >1 in hash_map:
                 return true 
             else:
-                false
+                return false
