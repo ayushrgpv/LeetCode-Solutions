@@ -6,7 +6,7 @@ class Solution(object):
         """
         hash_map ={}
         for i in nums:
-            if i >1 in hash_map:
+            if i  in hash_map:
                 return True 
             hash_map[i] =1
         return False
