@@ -8,5 +8,5 @@ class Solution(object):
         for i in range(len(nums)):
             if i >1 in hash_map:
                 return true 
-            count[i] =1
+            hash_map[i] =1
         return False
